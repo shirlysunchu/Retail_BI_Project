@@ -1,4 +1,4 @@
-# **🛍️📊 Retail Business Intelligence (BI) Analytics Project**
+# **Retail Business Intelligence (BI) Analytics Project🛍️📊**
 
 Retail BI Dashboard project analyzing Superstore dataset using Power BI and Python
 
