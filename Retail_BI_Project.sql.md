@@ -1,4 +1,4 @@
--- 1. Total Sales and Profit by Category
+1. Total Sales and Profit by Category
 
 SELECT
 
@@ -15,10 +15,7 @@ GROUP BY category
 ORDER BY total\_sales DESC;
 
 
-
-
-
--- 2. Monthly Sales Trend
+2. Monthly Sales Trend
 
 SELECT
 
@@ -35,10 +32,7 @@ GROUP BY order\_year, order\_month
 ORDER BY order\_year, order\_month;
 
 
-
-
-
--- 3. Top 10 Products by Profit
+3. Top 10 Products by Profit
 
 SELECT
 
@@ -56,9 +50,7 @@ LIMIT 10;
 
 
 
-
-
--- 4. Average Shipping Days by Ship Mode
+4. Average Shipping Days by Ship Mode
 
 SELECT
 
@@ -74,9 +66,7 @@ ORDER BY avg\_shipping\_days;
 
 
 
-
-
--- 5. Discount vs Profit Analysis
+5. Discount vs Profit Analysis
 
 SELECT
 
